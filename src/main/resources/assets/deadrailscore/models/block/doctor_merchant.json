@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "deadrailscore:block/doctor_merchant",
+    "front": "deadrailscore:block/doctor_merchant_front",
+    "side": "deadrailscore:block/doctor_merchant"
+  }
+}

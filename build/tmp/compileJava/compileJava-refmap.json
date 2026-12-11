@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "com/deadrailscore/mixin/ItemEntityMixin": {
+      "tick": "Lnet/minecraft/world/entity/item/ItemEntity;m_8119_()V"
+    }
+  },
+  "data": {
+    "searge": {
+      "com/deadrailscore/mixin/ItemEntityMixin": {
+        "tick": "Lnet/minecraft/world/entity/item/ItemEntity;m_8119_()V"
+      }
+    }
+  }
+}

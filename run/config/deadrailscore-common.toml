@@ -1,0 +1,114 @@
+[module1_physics_grabber]
+	#Maximum raycast reach in blocks to grab a dropped ItemEntity.
+	#Range: 1.5 ~ 12.0
+	grabMaxReach = 4.5
+	#Default floating anchor distance in front of player eyes.
+	#Range: 1.0 ~ 6.0
+	grabDefaultDistance = 2.5
+	#Minimum scroll-wheel anchor distance.
+	#Range: 0.5 ~ 4.0
+	grabMinDistance = 1.5
+	#Maximum scroll-wheel anchor distance.
+	#Range: 2.0 ~ 10.0
+	grabMaxDistance = 4.5
+	#Spring stiffness pulling the item to the anchor point.
+	#Range: 0.05 ~ 2.0
+	grabSpringStiffness = 0.45
+	#Velocity damping factor applied each tick while grabbed.
+	#Range: 0.05 ~ 0.99
+	grabDamping = 0.55
+	#Forward velocity impulse when left-clicking to throw a grabbed item.
+	#Range: 0.2 ~ 5.0
+	grabThrowVelocity = 1.35
+	#Durability hits a welded armor plate can absorb before breaking.
+	#Range: 1 ~ 500
+	weldedArmorDurability = 25
+	#Maximum number of physical items stored inside a Burlap Sack.
+	#Range: 1 ~ 64
+	burlapSackCapacity = 10
+
+[module2_train_fuel]
+	#Range: 1.0 ~ 100.0
+	fuelCoalPercent = 25.0
+	#Range: 1.0 ~ 100.0
+	fuelWoodPercent = 10.0
+	#Range: 1.0 ~ 100.0
+	fuelNewspaperPercent = 8.0
+	#Range: 1.0 ~ 100.0
+	fuelZombieCorpsePercent = 15.0
+	#Range: 1.0 ~ 100.0
+	fuelBanditCorpsePercent = 15.0
+	#Range: 1.0 ~ 100.0
+	fuelWolfCorpsePercent = 12.0
+	#Range: 1.0 ~ 100.0
+	fuelVampireCorpsePercent = 40.0
+	#Range: 1.0 ~ 100.0
+	fuelWerewolfCorpsePercent = 40.0
+	#Range: 10.0 ~ 200.0
+	maxTrainSpeedKmh = 65.0
+
+[module3_economy]
+	#Range: 1 ~ 10000
+	valueGoldBar = 50
+	#Range: 1 ~ 10000
+	valueSilverCup = 25
+	#Range: 1 ~ 10000
+	valuePainting = 75
+	#Range: 1 ~ 10000
+	valueMoneyBag = 100
+	#Range: 1 ~ 10000
+	valueBond = 150
+	#Range: 0 ~ 10000
+	bountyZombie = 10
+	#Range: 0 ~ 10000
+	bountyBandit = 35
+	#Range: 0 ~ 10000
+	bountyWolf = 20
+	#Range: 0 ~ 10000
+	bountyVampire = 75
+	#Range: 0 ~ 10000
+	bountyWerewolf = 85
+	#If true, Trading Mat sales credit all online players.
+	sharedTeamBalance = false
+
+[module4_station_shop]
+	#Configurable Station Merchant shop entries.
+	#Format: "item_id|nbt_json|display_name|price|count"
+	#Leave nbt_json empty if not needed (e.g. "minecraft:coal||Coal|15|1").
+	shopEntries = [
+		'tacz:modern_kinetic_gun|{GunId:"tacz:deagle"}|Deagle Revolver|35|1',
+		'tacz:modern_kinetic_gun|{GunId:"tacz:m700"}|M700 Rifle|75|1',
+		'tacz:modern_kinetic_gun|{GunId:"tacz:db_short"}|Shotgun|65|1',
+		'tacz:ammo|{AmmoId:"tacz:357mag"}|.357 Mag Ammo|15|12',
+		'tacz:ammo|{AmmoId:"tacz:308"}|.308 Rifle Ammo|20|10',
+		'tacz:ammo|{AmmoId:"tacz:12g"}|12G Shells|18|8',
+		"minecraft:coal||Coal|15|1",
+		"deadrailscore:bandage||Bandage|10|1",
+		"deadrailscore:snake_oil||Snake Oil|25|1",
+		"deadrailscore:welder||Welder|40|1",
+		"deadrailscore:metal_sheet||Metal Sheet|20|1",
+		"deadrailscore:burlap_sack||Burlap Sack|25|1",
+		"deadrailscore:sentry_turret||Turret|120|1"
+	]
+
+[module5_progression_and_spawning]
+	#Range: 10.0 ~ 10000.0
+	blocksPerKm = 100.0
+	#Range: 1.0 ~ 1000.0
+	goalKm = 80.0
+	#Range: 1.0 ~ 100.0
+	checkpointIntervalKm = 10.0
+	#Range: 0.0 ~ 10.0
+	daySpawnMultiplier = 0.35
+	#Range: 0.1 ~ 20.0
+	nightSpawnMultiplier = 2.0
+	#Range: 0.1 ~ 30.0
+	bloodMoonSpawnMultiplier = 4.5
+
+[module6_healing]
+	#Range: 5 ~ 200
+	bandageUseTicks = 40
+	#Range: 0.05 ~ 1.0
+	bandageHealPercent = 0.4
+	#Range: 0.05 ~ 1.0
+	snakeOilHealPercent = 0.5

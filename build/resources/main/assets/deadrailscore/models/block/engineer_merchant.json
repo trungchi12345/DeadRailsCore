@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "deadrailscore:block/engineer_merchant",
+    "front": "deadrailscore:block/engineer_merchant_front",
+    "side": "deadrailscore:block/engineer_merchant"
+  }
+}

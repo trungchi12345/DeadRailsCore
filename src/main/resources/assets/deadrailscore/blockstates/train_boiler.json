@@ -1,0 +1,12 @@
+﻿{
+  "variants": {
+    "facing=north,lit=false": { "model": "deadrailscore:block/train_boiler" },
+    "facing=south,lit=false": { "model": "deadrailscore:block/train_boiler", "y": 180 },
+    "facing=west,lit=false":  { "model": "deadrailscore:block/train_boiler", "y": 270 },
+    "facing=east,lit=false":  { "model": "deadrailscore:block/train_boiler", "y": 90 },
+    "facing=north,lit=true":  { "model": "deadrailscore:block/train_boiler_lit" },
+    "facing=south,lit=true":  { "model": "deadrailscore:block/train_boiler_lit", "y": 180 },
+    "facing=west,lit=true":   { "model": "deadrailscore:block/train_boiler_lit", "y": 270 },
+    "facing=east,lit=true":   { "model": "deadrailscore:block/train_boiler_lit", "y": 90 }
+  }
+}

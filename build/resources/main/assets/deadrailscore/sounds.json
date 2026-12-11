@@ -1,0 +1,26 @@
+{
+  "cash_register": {
+    "subtitle": "subtitles.deadrailscore.cash_register",
+    "sounds": [
+      "minecraft:entity/experience_orb/pickup"
+    ]
+  },
+  "welder_spark": {
+    "subtitle": "subtitles.deadrailscore.welder_spark",
+    "sounds": [
+      "minecraft:block/anvil/use"
+    ]
+  },
+  "sack_store": {
+    "subtitle": "subtitles.deadrailscore.sack_store",
+    "sounds": [
+      "minecraft:item/bundle/insert"
+    ]
+  },
+  "sack_dump": {
+    "subtitle": "subtitles.deadrailscore.sack_dump",
+    "sounds": [
+      "minecraft:item/bundle/drop_contents"
+    ]
+  }
+}

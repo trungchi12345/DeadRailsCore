@@ -1,0 +1,6 @@
+﻿{
+  "variants": {
+    "wood_variant=false": { "model": "deadrailscore:block/welded_armor_metal" },
+    "wood_variant=true": { "model": "deadrailscore:block/welded_armor_wood" }
+  }
+}

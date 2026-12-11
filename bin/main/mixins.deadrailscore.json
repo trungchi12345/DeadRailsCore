@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.deadrailscore.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "deadrailscore.refmap.json",
+  "mixins": [
+    "ItemEntityMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

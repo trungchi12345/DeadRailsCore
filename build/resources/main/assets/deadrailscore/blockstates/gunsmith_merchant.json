@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "deadrailscore:block/gunsmith_merchant" },
+    "facing=south": { "model": "deadrailscore:block/gunsmith_merchant", "y": 180 },
+    "facing=west":  { "model": "deadrailscore:block/gunsmith_merchant", "y": 270 },
+    "facing=east":  { "model": "deadrailscore:block/gunsmith_merchant", "y": 90 }
+  }
+}

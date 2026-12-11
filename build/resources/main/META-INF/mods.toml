@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="deadrailscore"
+version="1.0.0"
+displayName="DeadRailsCore"
+authors="DeadRailsCoreDev"
+description='''Comprehensive lightweight core mod replicating Dead Rails gameplay mechanics in Minecraft Forge 1.20.1, compatible with ItemPhysic Full and Create.'''
+
+[[dependencies.deadrailscore]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.deadrailscore]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.deadrailscore]]
+    modId="itemphysic"
+    mandatory=false
+    versionRange="[1.6.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.deadrailscore]]
+    modId="create"
+    mandatory=false
+    versionRange="[0.5.1,)"
+    ordering="AFTER"
+    side="BOTH"
